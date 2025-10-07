@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "aerial-odyssey",
+	"version": "${version}",
+	"name": "Aerial Odyssey",
+	"description": "Aerial Odyssey mod that adds something idk",
+	"authors": [
+		"Iqrx22"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/aerial-odyssey/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.iqrx.aerialodyssey.AerialOdyssey"
+		],
+		"fabric-datagen": [
+			"net.iqrx.aerialodyssey.AerialOdysseyDataGenerator"
+		],
+		"client":  [
+			"net.iqrx.aerialodyssey.AerialOdysseyClient"
+		]
+	},
+	"mixins": [
+		"aerial-odyssey.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
