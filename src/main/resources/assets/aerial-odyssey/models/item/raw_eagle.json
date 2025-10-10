@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "aerial-odyssey:item/raw_eagle"
+  }
+}
