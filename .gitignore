@@ -38,3 +38,6 @@ hs_err_*.log
 replay_*.log
 *.hprof
 *.jfr
+
+# Krita autosaves
+/src/main/resources/assets/aerial-odyssey/textures/item/.eagle_feather.png-autosave.kra

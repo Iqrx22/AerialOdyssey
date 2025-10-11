@@ -2,6 +2,7 @@ package net.iqrx.aerialodyssey;
 
 import net.fabricmc.api.ModInitializer;
 
+import net.iqrx.aerialodyssey.block.ModBlocks;
 import net.iqrx.aerialodyssey.item.ModItems;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -17,7 +18,7 @@ public class AerialOdyssey implements ModInitializer {
 	@Override
 	public void onInitialize() {
         ModItems.registerModItems();
-
+        ModBlocks.registerModBlocks();
 		//LOGGER.info("Hello Fabric world!");
 	}
 }
